@@ -12,63 +12,101 @@ The project was developed to demonstrate practical frontend development, backend
 
 ## Project Preview
 
-<!-- Add screenshots to the screenshots folders before publishing these images. -->
+CineBook provides separate interfaces for customers and administrators. The following screenshots demonstrate the main features and workflows of both sides of the application.
 
 ### Customer Interface
 
+The customer interface allows users to browse movies, check showtimes, select seats, simulate ticket payments, and manage their bookings.
+
 **1. Homepage**
+
+The homepage introduces CineBook and provides navigation to movies, showtimes, information, and contact pages. Customers can log in or register to access booking features.
 
 ![CineBook Homepage](screenshots/user/01-homepage.png)
 
 **2. Movie Catalogue**
 
+Displays the available movie collection with movie posters, genres, release status, duration, and language. Customers can browse movies and identify which films are currently showing or coming soon.
+
 ![Movie Catalogue](screenshots/user/02-movie-catalogue.png)
 
 **3. Movie Details and Showtimes**
+
+Shows detailed information about a selected movie, including its poster, description, genre, duration, language, release date, and trailer preview. Customers can continue to select an available showtime.
 
 ![Movie Details](screenshots/user/03-movie-details.png)
 
 **4. Seat Selection**
 
+Displays the cinema seating layout for a selected showtime. Customers can select available seats, review seat availability, and see the ticket price and booking total before proceeding.
+
 ![Seat Selection](screenshots/user/04-seat-selection.png)
 
 **5. Payment and Booking**
+
+Provides payment method selection and a simulated payment confirmation process. Customers can review their booking information and total amount before submitting a booking.
+
+Note: Payments are simulated for demonstration purposes. No real financial transactions are processed.
 
 ![Payment Interface](screenshots/user/05-payment.png)
 
 **6. My Bookings**
 
+Allows customers to review their booking history, including booking references, selected movies, showtimes, seats, ticket amounts, and booking statuses. Customers can track whether their bookings are pending or confirmed.
+
 ![Booking History](screenshots/user/06-my-bookings.png)
 
 ### Administrator Interface
 
+The administrator panel provides tools to manage cinema operations, including movies, showtimes, bookings, seats, customer feedback, messages, and reports.
+
 **1. Admin Dashboard**
+
+Provides an overview of cinema operations, displaying movie records, upcoming showtimes, daily bookings, confirmed revenue, and reviews awaiting responses. It also includes recent booking activity and quick access to common administrative tasks.
 
 ![Admin Dashboard](screenshots/admin/01-dashboard.png)
 
 **2. Movie Management**
 
+Allows administrators to add new movies, search and filter existing records, update movie information, and manage movie availability. Movies with booking history are protected from deletion.
+
 ![Movie Management](screenshots/admin/02-manage-movies.png)
 
 **3. Showtime Management**
+
+Allows administrators to schedule movie screenings by selecting a movie, date, time, cinema hall, and seat layout template. Existing showtimes can also be searched and filtered.
 
 ![Showtime Management](screenshots/admin/03-manage-showtimes.png)
 
 **4. Booking Management**
 
+Displays customer booking records with booking IDs, customer details, movie information, selected seats, payment amounts, and booking statuses. Administrators can review bookings and confirm or cancel pending reservations.
+
 ![Booking Management](screenshots/admin/04-manage-bookings.png)
 
 **5. Seat Management**
+
+Allows administrators to select a showtime and manage its seat inventory. This section supports seat availability, pricing, and booked-seat status management.
 
 ![Seat Management](screenshots/admin/05-manage-seats.png)
 
 **6. Customer Reviews and Support**
 
+Allows administrators to review customer feedback, search and filter reviews, hide or remove inappropriate reviews, and publish official responses to customer comments.
+
 ![Reviews and Support](screenshots/admin/06-reviews-support.png)
 
-**7. Booking and Revenue Reports**
+**7. Customer Message Management**
 
-![Admin Reports](screenshots/admin/07-reports.png)
+Provides a customer support interface for viewing submitted messages, checking message statuses, searching customer enquiries, and creating or updating administrative replies.
+
+![message management](screenshots/admin/07-manage-messages.png)
+
+**8. Booking and Revenue Reports**
+
+Allows administrators to generate reports for selected date ranges. The reporting section summarizes total bookings, confirmed, pending and cancelled reservations, confirmed revenue, daily performance, and booking performance by cinema hall.
+
+![Admin Reports](screenshots/admin/08-reports.png)
 
 ---
 
@@ -440,24 +478,50 @@ Movie-Ticket-Booking/
 │   ├── login.js
 │   └── other scripts
 │
+├── screenshots/
+│   ├── admin/
+│   │   ├── 01-dashboard.png
+│   │   ├── 02-manage-movies.png
+│   │   ├── 03-manage-showtimes.png
+│   │   ├── 04-manage-bookings.png
+│   │   ├── 05-manage-seats.png
+│   │   ├── 06-reviews-support.png
+│   │   ├── 07-manage-messages.png
+│   │   └── 08-reports.png
+│   │
+│   └── user/
+│       ├── 01-homepage.png
+│       ├── 02-movie-catalogue.png
+│       ├── 03-movie-details.png
+│       ├── 04-seat-selection.png
+│       ├── 05-payment.png
+│       └── 06-my-bookings.png
+│
 ├── uploads/
 │   ├── images/
 │   ├── posters/
 │   └── profiles/
 │
-├── index.php
-├── register.php
-├── login.php
-├── movies.php
-├── movie_details.php
-├── showtimes.php
+├── about.php
 ├── booking.php
-├── payment.php
+├── coming_soon.php
+├── contact.php
+├── index.php
+├── login.php
+├── logout.php
+├── messages.php
+├── movie_details.php
+├── movies.php
 ├── my_bookings.php
 ├── notifications.php
-├── messages.php
+├── payment.php
+├── privacy.php
+├── profile.php
+├── register.php
+├── save_cookie_consent.php
 ├── settings.php
-└── contact.php
+├── showtimes.php
+└── terms.php
 ```
 
 ---

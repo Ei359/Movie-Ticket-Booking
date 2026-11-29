@@ -571,7 +571,7 @@ Through this project, I gained practical experience in:
 
 Computing Student | Frontend & Web Developer
 
-- Portfolio: https://ei-thazin-khine-portfolio.vercel.app/
+- Portfolio: https://ei-thazin-khine-portfolio.vercel.app
 - GitHub: https://github.com/Ei359
 
 ---

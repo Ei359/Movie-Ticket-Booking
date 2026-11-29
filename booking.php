@@ -3036,7 +3036,7 @@ include 'includes/navbar.php';
                                             "
                                         >
 
-                                            Total Amount
+                                             Simulated Total
 
                                         </div>
 
@@ -3116,7 +3116,7 @@ include 'includes/navbar.php';
                                 >
 
                                     <?= $isLoggedIn
-                                        ? 'Proceed To Payment'
+                                        ? 'Continue to Demo Checkout'
                                         : 'Continue To Login'
                                     ?>
 
@@ -3142,7 +3142,7 @@ include 'includes/navbar.php';
                                     "
                                 ></i>
 
-                                Seats and prices are checked again before payment.
+                                 Seats and prices are verified before demo booking.
 
                             </div>
 

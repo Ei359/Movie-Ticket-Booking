@@ -1,21 +1,5 @@
 # CineBook – Online Movie Ticket Booking & Management System
 
-## Live Demo
-
-### Customer / User Interface
-
-[View CineBook Customer Website](https://cinebook-demo.rf.gd)
-
-The customer interface allows users to browse movies, check showtimes, select seats, complete simulated payments, and manage their bookings.
-
-### Administrator Interface
-
-[View CineBook Admin Login](https://cinebook-demo.rf.gd/admin/login.php)
-
-The administrator dashboard provides movie, showtime, seat, booking, review, customer support, and revenue report management.
-
-**Note:** CineBook is an educational project. All payments are simulated, and no real transactions are processed.
-
 Visitors can browse movies, register, log in, select seats, and make simulated bookings.
 
 CineBook is a web-based movie ticket booking and management system developed using PHP, MySQL, HTML5, CSS3, Bootstrap 5, and JavaScript.

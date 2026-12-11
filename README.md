@@ -10,6 +10,25 @@ It also includes a separate administrator dashboard where administrators can man
 
 The project was developed to demonstrate practical frontend development, backend programming, database management, authentication, and administrative system functionality.
 
+## Live Demo and Demo Access
+
+CineBook is deployed online with separate customer and administrator interfaces.
+
+**Customer Website:** https://cinebook-demo.rf.gd/
+
+**Administrator Login:** https://cinebook-demo.rf.gd/admin/login.php
+
+### Demo Administrator Credentials
+
+For reviewers who want to explore the administrator dashboard in the demonstration environment:
+
+| Field | Demo Login |
+|---|---|
+| Username | `admin` |
+| Password | `admin@123` |
+
+**Note:** This account is intended for portfolio demonstration purposes only. Payments are simulated, and no real transactions are processed.
+
 ---
 
 ## Project Preview
